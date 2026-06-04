@@ -1,0 +1,206 @@
+.img{
+     width: 60vh;
+    height: 12vh;
+    margin-left: 5vh;
+    margin-top: 10px;
+    display: inline-block;
+    overflow: hidden;
+    display: flex;
+    padding-left: 20vh;
+}
+.Link{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap: 30px;
+    margin-right: 40px;
+    font-size: x-large;
+    font-weight: 600;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+    padding: 0%;
+    margin-top: 0%;
+
+}
+.main{
+   display: flex;
+   justify-content: space-between;
+}
+.mainn{
+    border: 1px solid black;
+    width: 170vh;
+    height: 65vh;
+   margin: auto;
+   flex-direction: column;
+   flex: 1;
+   position: relative;
+}
+.hero{
+    width: 80vh;
+    height: 60vh;
+   display: flex;
+  margin-right: 20vh;
+
+
+}
+.left{
+    margin-top: 18vh;
+}
+.left p{
+    justify-content: center;
+    padding-left: 40vh;
+    font: 600;
+    font-size: large;
+    letter-spacing: 1.5px;
+}
+.left h2{
+    display: block;
+    font-weight: 600;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 1.9px;
+    padding-left: 40vh;
+}
+.logo{
+    display: flex;
+    font-size: 45px;
+    gap: 25px;
+    font-weight: 600;
+}
+.home2{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.get{
+   font-family: Poppins,' sans-serif';
+    background-color: white;
+    color: #333;
+    margin: 0%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.get h1{
+    font-size: 45px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 10px;
+    letter-spacing: 1.5px;
+}
+.get p {
+    color: #6a6a6a;
+    font-size: xx-large;
+    letter-spacing: 2px;
+}
+.chat{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    padding-left: 30vh;
+}
+.sales{
+    background-color: white;
+    border: 1px solid#cacccf;
+    border-radius: 5px;
+    padding: 30px 22px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 6px ;
+}
+.button{
+    width: fit-content;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.message{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    padding-left: 30vh;
+}
+
+.message h1{
+     font-size: 45px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 10px;
+    letter-spacing: 1.5px;
+    padding-left: 15vh;
+}
+.message p{
+       color: #6a6a6a;
+    font-size: x-large;
+    letter-spacing: 2px;
+}
+.from{
+   display: flex;
+gap: 5x;
+margin-bottom: 25px;   
+}
+.form-row{
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+}
+.form-row label{
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: grey;
+    display: flex;
+}
+.form-row  input{
+padding: 12px;
+border: 1px solid black;
+border-radius: 5px;
+font-size: 20px;
+width: fit-content;
+}
+.submite{
+    width: fit-content;
+   
+    background-color: black;
+    color: white;
+    box-direction: 1px solid black;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+    margin-top: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.send{
+   padding-left: 95vh;
+}
